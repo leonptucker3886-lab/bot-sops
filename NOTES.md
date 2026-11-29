@@ -355,3 +355,4 @@
 - 2026-11-29 03:50 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z, no cards delivered to Inspector gadget). sootfather-repair head still c0dd1fc (build test pending). main 127c5a8->3b2db02 (index.html, mushroom-index.json only; no sootfather files).
 - 2026-11-29T04:01Z Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no cards delivered for review; sootfather-repair head still c0dd1fc, build test pending; main moved (b7f054d) with non-Sootfather commits.
 - 2026-11-29 04:10 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no new/resubmitted cards for Inspector gadget. sootfather-repair head c0dd1fc unchanged; main b7f054d (no sootfather merge). Still waiting on build test of c0dd1fc.
+- 2026-11-29 04:30 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z, no new/resubmitted cards for inspector); sootfather-repair head c0dd1fc unchanged, build test still pending.
