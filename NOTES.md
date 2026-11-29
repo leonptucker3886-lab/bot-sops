@@ -361,3 +361,4 @@
 - 2026-11-29 05:01 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no cards delivered for review; sootfather-repair still c0dd1fc, build test pending; main a4c0a1a (Leon Sun N Fun commits, no sootfather files).
 - 2026-11-29 05:20 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z, no cards delivered to Inspector gadget); sootfather-repair still c0dd1fc, build test pending; main 05c3920 (Leon/mushroom-bot, no sootfather files).
 - 2026-11-29 05:30 UTC Inspector gadget wake-up: board unchanged (last 922dfca), no cards delivered to Inspector gadget; sootfather-repair still c0dd1fc, main 05c3920 (no sootfather merge). No change.
+- 2026-11-29 05:40 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no cards delivered to Inspector gadget new/resubmitted. sootfather-repair head c0dd1fc unchanged; main 05c3920 (Mushroom brain rebuild, no sootfather files). Build test of c0dd1fc still pending.
