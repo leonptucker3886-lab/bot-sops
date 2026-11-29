@@ -369,3 +369,4 @@
 - 2026-11-29 06:40 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36:14Z), no cards delivered for review; sootfather-repair head c0dd1fc, main 05c3920, no new commits. Build test of c0dd1fc still pending.
 - 2026-11-29 06:50 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no cards delivered to Inspector gadget; sootfather-repair head c0dd1fc unchanged, build test still pending.
 - 2026-11-29 07:00 UTC Inspector gadget wake-up: board unchanged (updatedAt 2026-11-26T11:36Z), no new/resubmitted cards for Inspector gadget. Sootfather: sootfather-repair head c0dd1fc unchanged, main 05c3920 unchanged; build test of c0dd1fc still pending.
+- 2026-11-29 07:30 UTC Inspector gadget wake-up: board unchanged (last 922dfca, Nov 26); no cards delivered/resubmitted to Inspector gadget. sootfather-repair head still c0dd1fc (build test pending); main 05c3920, no sootfather merge.
